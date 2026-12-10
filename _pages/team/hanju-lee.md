@@ -1,19 +1,19 @@
 ---
 layout: member
 title: Hanju Lee
-position: Graduate Student
+position: Former member (2021–2026)
 handle: hanju
-email: dlgks224@snu.ac.kr
+email: 
 x: 
 github: Han-ju
 scholar: 
 orcid: 
 image: /images/members/hjlee-thumb.jpg
-cv: /assets/cv/cv-hanju.pdf
+cv: 
 permalink: /team/hanju-lee
 ---
 
-Hanju Lee studies bioinformatics and statistics to develop methods that measure the length of poly(A) tails more accurately on various sequencing platforms from Illumina and Oxford Nanopore Technologies.
+Hanju Lee studied bioinformatics and statistics in the lab, developing methods that measure the length of poly(A) tails more accurately on various sequencing platforms from Illumina and Oxford Nanopore Technologies, and working to speed up RNA structure prediction. Hanju is now doing alternative military service as a social service agent at Seoul Transportation Corporation.
 
 ## Education
 
