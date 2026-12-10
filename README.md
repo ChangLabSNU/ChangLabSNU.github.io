@@ -52,7 +52,7 @@ checks these files and stops with a list of problems (an author `link` missing f
   cron mails whatever it prints to `MAILTO`, so you hear only of changes and failures):
 
   ```
-  17 * * * * /home/hyeshik/ChangLabSNU.github.io/sync.sh -q
+  0 6 * * * /home/hyeshik/ChangLabSNU.github.io/sync.sh -q
   ```
 
 Asset and navigation links are root-relative (`{{ site.baseurl }}/...`), never

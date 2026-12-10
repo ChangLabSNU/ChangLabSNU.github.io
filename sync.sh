@@ -3,7 +3,7 @@
 # nginx from $DEST) with what GitHub Pages serves: the current origin/main,
 # built the same way as .github/workflows/jekyll.yml builds it. The build runs
 # on an export of that commit, not on this working tree, so local edits or
-# another checked-out branch never reach the mirror. Meant to run hourly from
+# another checked-out branch never reach the mirror. Runs daily at 6 AM from
 # cron (the line is in CLAUDE.md).
 #
 #   ./sync.sh       fetch, build, publish, and list what changed
@@ -27,6 +27,8 @@ for arg in "$@"; do
 done
 
 PATH="$HOME/bin:$PATH"  # cdrun lives there; cron's PATH does not have it
+# Cron sets no locale, and Ruby then reads the sources as US-ASCII and fails.
+export LANG=C.UTF-8 LC_ALL=C.UTF-8
 cd "$(dirname "$0")"
 
 # Cron and a manual run must not overlap.

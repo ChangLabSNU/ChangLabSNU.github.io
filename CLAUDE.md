@@ -259,12 +259,14 @@ A lock stops a cron run and a manual run from overlapping, and the export shares
 checkout's `.jekyll-cache/pictures`, so photos are not re-encoded on every run. That
 docroot also holds hand-placed directories that are not in this repo; they are listed in
 `KEEP` in `sync.sh` and protected from the delete. `-n` is a dry run, `-q` (for cron)
-prints only changes and errors. It is meant to run hourly from the user's crontab:
+prints only changes and errors. It runs daily at 6 AM (KST) from the user's crontab,
+installed 2026-12-10:
 
-    17 * * * * /home/hyeshik/ChangLabSNU.github.io/sync.sh -q
+    0 6 * * * /home/hyeshik/ChangLabSNU.github.io/sync.sh -q
 
-Running it for real publishes to the mirror: leave that, and installing the cron line, to
-the user.
+Cron sets no locale, so the script exports a UTF-8 one itself (without it Ruby reads the
+sources as US-ASCII and the build fails). Running it for real publishes to the mirror:
+leave that, and changing the cron line, to the user.
 
 Because of the mirror, links to the site's own pages and assets must be root-relative
 (`{{ site.baseurl }}/...` or `relative_url`), never `{{ site.url }}`: an absolute qbio.io
