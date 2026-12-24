@@ -107,7 +107,7 @@ update the matching rule.
 - **publist.yml** — Publications. Authors reference members via `link` field (matching team.yml) or external authors via `name`. Supports `is_first`/`is_corresponding` markers. `vip` is the volume and pages (or "in press"); `marked: 1` puts a triangle before the title.
 - **fellowships.yml** — Fellowships and scholarships, listed on the recipient's profile as "<title> from <donor>" (so a donor reads "the X Foundation"). `recipient` is a team.yml `link`.
 - **alumni_members.yml** — Former members with `start_date`/`end_date` as `[year, month, day]` arrays.
-- **alumni_interns.yml** — Undergraduate interns with `year_begin`/`year_end`.
+- **alumni_interns.yml** — Undergraduate interns with `year_begin`/`year_end`, sorted by `year_end`, newest first (the team page groups them by it).
 - **resources.yml** — Software and other materials shared from the lab. Fields: `name`, `link`, `category` (software/resource), `info` (one-line subtitle), `description`, optional `image` (file in `images/resources/`), `links` (list of `title`/`url`) and `license`.
 - **news.yml** — Announcements with `date` (string like "Feb 24, 2025") and `headline` (HTML supported). Newest first.
 

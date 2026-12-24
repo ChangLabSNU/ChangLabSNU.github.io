@@ -35,23 +35,23 @@ permalink: /team/
 Both former and current interns are on this list.
 
 {%- comment -%}
-  One row per starting year (_data/alumni_interns.yml is sorted newest year
-  first), names joined by commas; an internship that ran into a later year
-  shows "(–<year>)".
+  One row per final year (_data/alumni_interns.yml is sorted by year_end, newest
+  first), names joined by commas; an internship that began in an earlier year
+  shows "(<year>–)".
 {%- endcomment %}
 
 <div class="intern-list" markdown="0">
 {%- for person in site.data.alumni_interns %}
-{%- if prev_year != person.year_begin %}
+{%- if prev_year != person.year_end %}
 {%- unless forloop.first %}</div>
 </div>{% endunless %}
 <div class="intern-year">
-<div class="intern-year-label">{{ person.year_begin }}</div>
+<div class="intern-year-label">{{ person.year_end }}</div>
 <div class="intern-names">
 {%- else %}, {% endif -%}
 {%- if person.link %}<a href="{{ site.baseurl }}/team/{{ person.link }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif -%}
-{%- if person.year_begin != person.year_end %} (–{{ person.year_end }}){% endif -%}
-{%- assign prev_year = person.year_begin -%}
+{%- if person.year_begin != person.year_end %} ({{ person.year_begin }}–){% endif -%}
+{%- assign prev_year = person.year_end -%}
 {%- endfor %}</div>
 </div>
 </div>

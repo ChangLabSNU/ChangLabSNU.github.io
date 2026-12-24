@@ -140,7 +140,7 @@ module Jekyll
         end
       end
 
-      # _pages/team.md prints a year heading whenever year_begin changes from
+      # _pages/team.md prints a year heading whenever year_end changes from
       # the entry before, so the list has to stay grouped, newest year first.
       def check_alumni_interns
         previous = nil
@@ -152,13 +152,13 @@ module Jekyll
             next
           end
           problem("alumni_interns", m, i, "`year_end` is before `year_begin`") if last < first
-          if previous && first > previous
-            problem("alumni_interns", m, i, "year_begin #{first} comes after #{previous}; keep newest years first")
+          if previous && last > previous
+            problem("alumni_interns", m, i, "year_end #{last} comes after #{previous}; keep newest years first")
           end
           if m["link"] && !member_page?(m["link"])
             problem("alumni_interns", m, i, "no profile page _pages/team/#{m["link"]}.md")
           end
-          previous = first
+          previous = last
         end
       end
 

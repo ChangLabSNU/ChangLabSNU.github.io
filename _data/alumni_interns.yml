@@ -8,14 +8,14 @@
   year_end: 2027
   affiliation_then: Seoul National University
 
-- name: Jiho Park
-  year_begin: 2026
-  year_end: 2026
-  affiliation_then: Seoul National University
-
 - name: Taehwan Ahn
   year_begin: 2026
   year_end: 2027
+  affiliation_then: Seoul National University
+
+- name: Jiho Park
+  year_begin: 2026
+  year_end: 2026
   affiliation_then: Seoul National University
 
 - name: Bomin Kim
@@ -251,6 +251,12 @@
   year_end: 2021
   affiliation_then: SNU
 
+- name: Hanju Lee
+  year_begin: 2019
+  year_end: 2021
+  affiliation_then: SNU
+  link: hanju-lee
+
 - name: Eun Hwa Jo
   year_begin: 2020
   year_end: 2020
@@ -282,19 +288,13 @@
   year_end: 2020
   affiliation_then: Yonsei University
 
-- name: Ju Hyung Lee
-  year_begin: 2019
-  year_end: 2019
-  affiliation_then: Ghent University
-
-- name: Hanju Lee
-  year_begin: 2019
-  year_end: 2021
-  affiliation_then: SNU
-  link: hanju-lee
-
 - name: Ari Hong
   year_begin: 2019
   year_end: 2020
   affiliation_then: SNU
   link: ari-hong
+
+- name: Ju Hyung Lee
+  year_begin: 2019
+  year_end: 2019
+  affiliation_then: Ghent University
