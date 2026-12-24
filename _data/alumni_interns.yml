@@ -1,3 +1,13 @@
+- name: Kieun Kim
+  year_begin: 2026
+  year_end: 2027
+  affiliation_then: Korea University
+
+- name: Jeasang You
+  year_begin: 2026
+  year_end: 2027
+  affiliation_then: Seoul National University
+
 - name: Jiho Park
   year_begin: 2026
   year_end: 2026
@@ -5,7 +15,7 @@
 
 - name: Taehwan Ahn
   year_begin: 2026
-  year_end: 2026
+  year_end: 2027
   affiliation_then: Seoul National University
 
 - name: Bomin Kim
